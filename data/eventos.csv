@@ -1,0 +1,6 @@
+Fecha_Hora,Event_Name,Institucion_ID,Usuario_Rol,Estudiante_ID,Cohorte,Fase_AARRR,Detalle
+2026-07-14 18:19:26,page_opened,EDU-001,Director,,COHORTE_EDUPREDICT_JULIO_SEM_01,Adquisición,Ingreso inicial al MVP
+2026-07-14 18:19:45,page_opened,EDU-001,Director,,COHORTE_EDUPREDICT_JULIO_SEM_01,Adquisición,Ingreso inicial al MVP
+2026-07-14 18:25:00,page_opened,EDU-001,Director,,COHORTE_EDUPREDICT_JULIO_SEM_01,Adquisición,Ingreso inicial al MVP
+2026-07-14 18:30:41,page_opened,EDU-001,Director,,COHORTE_EDUPREDICT_JULIO_SEM_01,Adquisición,Ingreso inicial al MVP
+2026-07-14 18:31:07,risk_dashboard_viewed,EDU-001,Director,,COHORTE_EDUPREDICT_JULIO_SEM_01,Activación,Vista dashboard

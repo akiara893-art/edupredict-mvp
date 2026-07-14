@@ -1,0 +1,9 @@
+Estudiante_ID,Institucion_ID,Nombre,Grado,Seccion,Asistencia_Pct,Promedio_Notas,Repitencia,Factor_Socioeconomico
+STU-001,EDU-001,Estudiante 01,3° Secundaria,A,68,10.5,Sí,Alto riesgo
+STU-002,EDU-001,Estudiante 02,4° Secundaria,B,82,12.8,No,Medio riesgo
+STU-003,EDU-001,Estudiante 03,2° Secundaria,A,94,16.2,No,Bajo riesgo
+STU-004,EDU-002,Estudiante 04,5° Secundaria,C,73,11.4,Sí,Medio riesgo
+STU-005,EDU-002,Estudiante 05,1° Secundaria,A,88,13.5,No,Medio riesgo
+STU-006,EDU-003,Estudiante 06,3° Secundaria,B,64,9.8,Sí,Alto riesgo
+STU-007,EDU-003,Estudiante 07,4° Secundaria,A,79,14.1,No,Alto riesgo
+STU-008,EDU-003,Estudiante 08,2° Secundaria,C,91,15.3,No,Bajo riesgo

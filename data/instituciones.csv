@@ -1,0 +1,4 @@
+Institucion_ID,Institucion,Tipo,Distrito,Cohorte,Fecha_Registro,Canal,Estado
+EDU-001,Colegio Piloto A,Privado,Trujillo,COHORTE_EDUPREDICT_JULIO_SEM_01,2026-07-08,LinkedIn,Activo
+EDU-002,Colegio Piloto B,Privado,Víctor Larco,COHORTE_EDUPREDICT_JULIO_SEM_01,2026-07-10,Correo,Activo
+EDU-003,Colegio Piloto C,Público,La Esperanza,COHORTE_EDUPREDICT_JULIO_SEM_01,2026-07-12,Contacto directo,Activo
